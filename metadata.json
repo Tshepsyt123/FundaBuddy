@@ -1,0 +1,7 @@
+{
+  "name": "FundaBuddy AI",
+  "description": "Your ultimate AI-powered student assistant for mastering fundamentals. Features include smart study chat with Google Search grounding, a real-time voice tutor using Gemini Live, and visual concept generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
